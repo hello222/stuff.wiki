@@ -1,3 +1,5 @@
+What you'll learn
+
 Training Course Content
 This introductory course in Website Design is designed to cover the following modules:
 
