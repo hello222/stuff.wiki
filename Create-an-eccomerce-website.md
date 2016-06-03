@@ -1,5 +1,5 @@
 Create an eccomerce website Qualification:
-Certificate of Attendance (Certificate of Attendance/Completion/Achievement (no assessment element))
+****  Foundation in Eccomerce web design  (Certificate of Attendance/Completion/Achievement (no assessment element))
 Level:
  BeginnerIntermediateAdvanced
 Length:
