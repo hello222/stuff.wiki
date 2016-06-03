@@ -10,7 +10,7 @@ Courses
 
 Basic Wordpress
 
-WordPress Training Courses
+(TTC) WordPress Training Course
 Learn WordPress & build a website in ONE day for £135.
 
 
