@@ -9,13 +9,13 @@ Short full time
 Class size:
 Not specified
 Next start date:
-To be Announced
+To be Anounced
 More dates
 Time:
-10:00am - 5:00pm
+To be Announced
 
 Location:
-To be Announce
+To be Announced
 Map
 £295
 per course
